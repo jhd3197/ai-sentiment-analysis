@@ -1,0 +1,8 @@
+# Core dependencies
+prompture
+pydantic>=2.0.0
+python-dotenv
+
+# Jupyter notebook support
+notebook
+ipykernel
